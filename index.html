@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Surprise pour Elise 💌</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <section id="step1" class="step active">
+            <h1>Do you love me? 💖</h1>
+            <p class="subtitle">Arrête d'hésiter là orgh</p>
+            <div class="actions">
+                <button id="btnYes" class="btn btn--primary">Yes</button>
+                <button id="btnNo" class="btn btn--secondary">No</button>
+            </div>
+        </section>
+
+        <section id="noMsg" class="step">
+            <h1>Nan mais tu joues à quoi en fait ?</h1>
+            <p class="subtitle">Hey vzy tu casses la tête</p>
+            <div class="actions"><button id="restartFromNo" class="btn btn--primary">Recommencer</button></div>
+        </section>
+
+        <section id="memoryStep" class="step">
+            <h1>Trouve les paires 💞</h1>
+            <p class="subtitle">Clique 2 cartes à la fois. Les paires trouvées changent de couleur.</p>
+            <div id="memoGrid" class="grid memory-grid"></div>
+            <p id="memoStatus" class="status-text">Paires trouvées : 0 / 8</p>
+            <div class="actions"><button id="memoRestart" class="btn btn--secondary">Recommencer</button></div>
+        </section>
+
+        <section id="qcmStep" class="step">
+            <h1>Vous avez réussi la première étape ✨</h1>
+            <p class="subtitle">Connaissez-vous bien Noam ?</p>
+            <div class="qcm-form">
+                <form id="quizForm">
+                    <fieldset class="question-group">
+                        <legend class="question-title">1) Quel est mon plat préféré ?</legend>
+                        <label class="option"><input type="radio" name="q1" value="a"> a) les pizzas</label>
+                        <label class="option"><input type="radio" name="q1" value="b"> b) les frites</label>
+                        <label class="option"><input type="radio" name="q1" value="c"> c) les lasagnes</label>
+                        <label class="option"><input type="radio" name="q1" value="d"> d) aucune de ses réponses</label>
+                    </fieldset>
+                    <fieldset class="question-group">
+                        <legend class="question-title">2) Quel sport(s) ai-je fait durant toute ma vie ?</legend>
+                        <label class="option"><input type="radio" name="q2" value="a"> a) le football</label>
+                        <label class="option"><input type="radio" name="q2" value="b"> b) le basket et le judo</label>
+                        <label class="option"><input type="radio" name="q2" value="c"> c) le volley</label>
+                        <label class="option"><input type="radio" name="q2" value="d"> d) le caca</label>
+                    </fieldset>
+                    <fieldset class="question-group">
+                        <legend class="question-title">3) Qu'est ce que j'aime le plus au monde ?</legend>
+                        <label class="option"><input type="radio" name="q3" value="a"> a) les voitures</label>
+                        <label class="option"><input type="radio" name="q3" value="b"> b) Elise Napolitano</label>
+                        <label class="option"><input type="radio" name="q3" value="c"> c) Moi</label>
+                    </fieldset>
+                    <div class="form-actions">
+                        <p class="subtitle">Coche une seule réponse par question</p>
+                        <div>
+                            <button type="reset" id="quizReset" class="btn btn--secondary">Réinitialiser</button>
+                            <button type="button" id="quizCheck" class="btn btn--primary">Vérifier</button>
+                        </div>
+                    </div>
+                </form>
+                <p id="quizResult" class="status-text"></p>
+            </div>
+        </section>
+
+        <section id="finalGameStep" class="step">
+            <h1>Dernière étape : esquive les balles 🚀🖤</h1>
+            <p class="subtitle">Appuie sur Play puis utilise les boutons pour te déplacer.</p>
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+            <div class="actions game-controls">
+                <button id="moveLeft" class="btn btn--secondary">⬅️ Gauche</button>
+                <button id="playGameBtn" class="btn btn--primary">Play ▶️</button>
+                <button id="moveRight" class="btn btn--secondary">➡️ Droite</button>
+            </div>
+            <p class="status-text">Temps restant : <span id="timeLeft">25</span> s</p>
+            <p id="gameResult" class="status-text"></p>
+        </section>
+
+        <section id="successStep" class="step">
+            <h1>Bravo — vous avez réussi ! 🌟</h1>
+            <div class="actions"><button id="readMsgBtn" class="btn btn--primary">Lire le message</button></div>
+        </section>
+
+        <section id="finalMessage" class="step">
+            <div class="typing-container">
+                <p class="typing-text" id="typingArea"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
